@@ -1,5 +1,8 @@
-# GitHub Account Finder (Search by Name)
 
+
+
+# Task 2: GitHub Account Finder (Search by Name)
+ ### Task 1 is given in a separate folder, please have a looks
 A simple React-based tool that searches GitHub user accounts by name using the official GitHub Search API.  
 This project is built only for **Task 2** of the Web Programming assignment.
 
